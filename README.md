@@ -2,13 +2,12 @@
 <p>Dev from 🇵🇭</p>
 <p>I like thinking of better solutions for outdated systems and workflows.</p>
 
-<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Backend%3A+Node.js+%2F+Express+%2F+Flask+%2F+Android;Currently+building%3A+Synkro;Studying+at+the++University+of+Mindanao;Privacy-first+%7C+Encryption" alt="Typing SVG" />
 </p>
 
 <div align="center">
+<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 
 [![Kreo141's GitHub stats](https://github-stats-extended.vercel.app/api/?username=kreo141&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Kreo141's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)](https://github-stats-extended.vercel.app/api/?username=kreo141&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Kreo141's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)
 
