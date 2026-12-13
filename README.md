@@ -8,6 +8,8 @@
 
 <div align="center">
 
+<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
+
 [![Kreo141's GitHub stats](https://github-stats-extended.vercel.app/api/?username=kreo141&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Kreo141's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)](https://github-stats-extended.vercel.app/api/?username=kreo141&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Kreo141's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=kreo141&langs_count=5)
